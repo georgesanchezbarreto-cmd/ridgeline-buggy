@@ -2,6 +2,10 @@
 
 A free 3D buggy driving game that runs in your browser. 33 places, 18 vehicles, 9 modes. Works on desktop and phone.
 
+[![Ridgeline Buggy v3 ad](ridgeline-v3-preview.gif)](ridgeline-v3-ad-9x16.mp4)
+
+Watch the v3 ad: [vertical](ridgeline-v3-ad-9x16.mp4) · [widescreen](ridgeline-v3-ad-16x9.mp4)
+
 Play: open index.html, or the GitHub Pages link for this repository.
 
 Sponsors: 5 trackside billboard spots are open. Ask for rates on X: https://x.com/driflinenr . Payment by invoice and bank transfer.
